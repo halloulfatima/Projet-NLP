@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Local application data
+/interface_web/backend/promptguard.sqlite3*
+/interface_web/backend/results/
+
+# Generated datasets, representations, and model outputs
+/corpus_A_pretraite/
+/corpus_pretraite/
+/representations/
+/resultats_application_A/
+*.csv
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.zip
+!/modeles_injection_prompt.zip
+
+# Notebook and editor state
+.ipynb_checkpoints/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+
+# Empty placeholders
+/creer_dataset.ipynb
+/generer_notebooks_corpus_A.py
