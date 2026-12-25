@@ -15,11 +15,14 @@ from pathlib import Path
 from typing import Iterator
 
 import pandas as pd
-from fastapi import Depends, FastAPI, File, HTTPException, UploadFile
+from fastapi import Depends, FastAPI, File, Header, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
+from access_control import access_code_matches
+from evaluer_annotations_corpus_A import load_evaluation_report
 from inference import (
     CLASSES,
     PromptDetector,
@@ -33,6 +36,26 @@ backend_dir = Path(__file__).resolve().parent
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("promptguard.api")
+
+public_mode = os.environ.get("PROMPTGUARD_PUBLIC_MODE", "").strip().lower() in {
+    "1",
+    "true",
+    "yes",
+}
+access_code = os.environ.get("PROMPTGUARD_ACCESS_CODE", "")
+if public_mode and len(access_code) < 20:
+    raise RuntimeError(
+        "PROMPTGUARD_PUBLIC_MODE requires a PROMPTGUARD_ACCESS_CODE "
+        "of at least 20 characters."
+    )
+
+
+def require_access_code(
+    x_promptguard_code: str | None = Header(default=None, alias="X-PromptGuard-Code"),
+) -> None:
+    if not access_code_matches(access_code, x_promptguard_code):
+        raise HTTPException(status_code=401, detail="Code d’accès invalide.")
+
 
 app = FastAPI(
     title="PromptGuard API",
@@ -49,15 +72,17 @@ app.add_middleware(
     allow_origins=[origin.strip() for origin in origins if origin.strip()],
     allow_credentials=False,
     allow_methods=["GET", "POST"],
-    allow_headers=["Content-Type"],
+    allow_headers=["Content-Type", "X-PromptGuard-Code"],
 )
 
 detector = PromptDetector()
 jobs: dict[str, dict] = {}
 jobs_lock = threading.Lock()
 batch_executor = ThreadPoolExecutor(max_workers=1, thread_name_prefix="promptguard-batch")
-database_path = backend_dir / "promptguard.sqlite3"
-results_dir = backend_dir / "results"
+data_dir = Path(os.environ.get("PROMPTGUARD_DATA_DIR", str(backend_dir))).expanduser()
+data_dir.mkdir(parents=True, exist_ok=True)
+database_path = data_dir / "promptguard.sqlite3"
+results_dir = data_dir / "results"
 results_dir.mkdir(parents=True, exist_ok=True)
 max_upload_bytes = 100 * 1024 * 1024
 max_uncompressed_bytes = 100 * 1024 * 1024
@@ -238,12 +263,28 @@ def _model_summary() -> dict:
     }
 
 
-@app.get("/api/health")
+@app.get("/api/health", dependencies=[Depends(require_access_code)])
 def health() -> dict:
     return {"status": "ok", "model": _model_summary()}
 
 
-@app.post("/api/predict")
+@app.get("/api/evaluation", dependencies=[Depends(require_access_code)])
+def evaluation() -> dict:
+    try:
+        return load_evaluation_report()
+    except FileNotFoundError as exc:
+        logger.error("Evaluation report is missing")
+        raise HTTPException(
+            status_code=503, detail="Le rapport d'évaluation est indisponible."
+        ) from exc
+    except (OSError, json.JSONDecodeError, ValueError) as exc:
+        logger.exception("Could not load the evaluation report")
+        raise HTTPException(
+            status_code=500, detail="Le rapport d'évaluation est invalide."
+        ) from exc
+
+
+@app.post("/api/predict", dependencies=[Depends(require_access_code)])
 def predict(request: PredictionRequest, user: dict = Depends(local_user)) -> dict:
     try:
         result = detector.predict_one(request.text)
@@ -405,7 +446,7 @@ def _read_uploaded_frame(filename: str, content: bytes) -> pd.DataFrame:
         raise HTTPException(status_code=400, detail="L’archive ZIP est invalide.") from exc
 
 
-@app.get("/api/history")
+@app.get("/api/history", dependencies=[Depends(require_access_code)])
 def get_history(user: dict = Depends(local_user)) -> dict:
     with _database() as connection:
         rows = connection.execute(
@@ -442,7 +483,11 @@ def get_history(user: dict = Depends(local_user)) -> dict:
     return {"records": records}
 
 
-@app.post("/api/jobs", status_code=202)
+@app.post(
+    "/api/jobs",
+    status_code=202,
+    dependencies=[Depends(require_access_code)],
+)
 async def create_batch_job(
     file: UploadFile = File(...), user: dict = Depends(local_user)
 ) -> dict:
@@ -552,7 +597,7 @@ def _history_job(row: sqlite3.Row) -> dict:
     }
 
 
-@app.get("/api/jobs/{job_id}")
+@app.get("/api/jobs/{job_id}", dependencies=[Depends(require_access_code)])
 def get_batch_job(job_id: str, user: dict = Depends(local_user)) -> dict:
     with jobs_lock:
         job = jobs.get(job_id)
@@ -573,7 +618,10 @@ def get_batch_job(job_id: str, user: dict = Depends(local_user)) -> dict:
     return _history_job(row)
 
 
-@app.get("/api/jobs/{job_id}/download")
+@app.get(
+    "/api/jobs/{job_id}/download",
+    dependencies=[Depends(require_access_code)],
+)
 def download_batch_result(
     job_id: str, user: dict = Depends(local_user)
 ) -> FileResponse:
@@ -607,3 +655,8 @@ def download_batch_result(
         media_type="text/csv",
         filename=f"predictions_{job_id}.csv",
     )
+
+
+static_dir = backend_dir / "static"
+if static_dir.is_dir():
+    app.mount("/", StaticFiles(directory=static_dir, html=True), name="frontend")

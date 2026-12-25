@@ -1,1 +1,1 @@
-modeles_injection_prompt.zip filter=lfs diff=lfs merge=lfs -text
+archives/modeles_injection_prompt.zip filter=lfs diff=lfs merge=lfs -text

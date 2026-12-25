@@ -1,0 +1,16 @@
+.git
+.venv
+**/.venv
+**/__pycache__
+**/node_modules
+**/dist
+**/.env*
+**/promptguard.sqlite3
+**/results
+*.ipynb
+*.csv
+*.npy
+*.npz
+*.zip
+!archives/modeles_injection_prompt.zip
+datasets/

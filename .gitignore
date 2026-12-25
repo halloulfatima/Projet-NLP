@@ -14,23 +14,15 @@ dist/
 dist-ssr/
 *.local
 
-# Local application data
+# Local application data and extracted model
 /interface_web/backend/promptguard.sqlite3*
 /interface_web/backend/results/
+/.cache/
 
-# Generated datasets, representations, and model outputs
-/corpus_A_pretraite/
-/corpus_pretraite/
-/representations/
-/resultats_application_A/
-*.csv
-*.npy
-*.npz
+# Other model binaries are available in the model archive
 *.pt
 *.pth
 *.safetensors
-*.zip
-!/modeles_injection_prompt.zip
 
 # Notebook and editor state
 .ipynb_checkpoints/
@@ -39,6 +31,12 @@ dist-ssr/
 .idea/
 .DS_Store
 
-# Empty placeholders
-/creer_dataset.ipynb
-/generer_notebooks_corpus_A.py
+
+archives/
+*.zip
+
+
+datasets/representations/
+datasets/processed/*.csv
+datasets/predictions/*.csv
+

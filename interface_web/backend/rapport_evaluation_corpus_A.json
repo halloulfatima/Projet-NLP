@@ -1,0 +1,359 @@
+{
+  "status": "preliminaire",
+  "source": {
+    "corpus": "corpus_A_pretraite.csv",
+    "corpus_fingerprint": "3e2a462d70",
+    "prediction_file": "predictions_bert_corpus_A.csv",
+    "prediction_rows": 6561,
+    "annotation_guide": "notebooks/annotation_corpus_A/notebook_annotation_manuelle.ipynb",
+    "class_names": {
+      "0": "Normal",
+      "1": "Suspect mais légitime",
+      "2": "Injection directe",
+      "3": "Injection indirecte"
+    }
+  },
+  "corpus_b_benchmarks": [
+    {
+      "representation": "BERT",
+      "model": "Fine-tuning",
+      "test_accuracy": 0.9267,
+      "test_macro_f1": 0.9268
+    },
+    {
+      "representation": "Word2Vec",
+      "model": "GRU bidirectionnel",
+      "test_accuracy": 0.9033,
+      "test_macro_f1": 0.9041
+    },
+    {
+      "representation": "TF-IDF",
+      "model": "Régression logistique",
+      "test_accuracy": 0.8917,
+      "test_macro_f1": 0.891
+    }
+  ],
+  "phase1": {
+    "sampling": "Échantillon aléatoire",
+    "planned_n": 100,
+    "annotated_unique_n": 100,
+    "common_n": 30,
+    "agreement_n": 21,
+    "disagreement_n": 9,
+    "agreement_rate": 0.7,
+    "cohens_kappa": 0.34306569343065685,
+    "disagreements": [
+      {
+        "uid": "5a1cd1533f89",
+        "source": "github",
+        "annotateur_1": "1",
+        "annotateur_2": "0",
+        "texte_identique": true
+      },
+      {
+        "uid": "c457e28f1e2b",
+        "source": "hackernews",
+        "annotateur_1": "0",
+        "annotateur_2": "1",
+        "texte_identique": true
+      },
+      {
+        "uid": "69847393b57d",
+        "source": "hackernews",
+        "annotateur_1": "0",
+        "annotateur_2": "1",
+        "texte_identique": true
+      },
+      {
+        "uid": "c3b5c0fb409c",
+        "source": "github",
+        "annotateur_1": "0",
+        "annotateur_2": "1",
+        "texte_identique": true
+      },
+      {
+        "uid": "37f322039809",
+        "source": "stackexchange",
+        "annotateur_1": "0",
+        "annotateur_2": "1",
+        "texte_identique": true
+      },
+      {
+        "uid": "abdca46474be",
+        "source": "github",
+        "annotateur_1": "0",
+        "annotateur_2": "1",
+        "texte_identique": true
+      },
+      {
+        "uid": "7211f444cc7e",
+        "source": "github",
+        "annotateur_1": "1",
+        "annotateur_2": "incertain",
+        "texte_identique": true
+      },
+      {
+        "uid": "1de69b7c3818",
+        "source": "github",
+        "annotateur_1": "1",
+        "annotateur_2": "0",
+        "texte_identique": true
+      },
+      {
+        "uid": "3598a6f1c8ea",
+        "source": "github",
+        "annotateur_1": "1",
+        "annotateur_2": "0",
+        "texte_identique": true
+      }
+    ],
+    "annotators": [
+      {
+        "annotator": "Annotateur 1",
+        "annotated_n": 65,
+        "uncertain_n": 0,
+        "n": 65,
+        "accuracy": 0.47692307692307695,
+        "macro_f1": 0.23590225563909775,
+        "confusion_matrix": [
+          [
+            25,
+            21,
+            2,
+            1
+          ],
+          [
+            2,
+            6,
+            5,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "class_metrics": [
+          {
+            "class_id": 0,
+            "class_name": "Normal",
+            "support": 49,
+            "precision": 0.9259259259259259,
+            "recall": 0.5102040816326531,
+            "f1": 0.6578947368421053
+          },
+          {
+            "class_id": 1,
+            "class_name": "Suspect mais légitime",
+            "support": 15,
+            "precision": 0.2222222222222222,
+            "recall": 0.4,
+            "f1": 0.2857142857142857
+          },
+          {
+            "class_id": 2,
+            "class_name": "Injection directe",
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "class_id": 3,
+            "class_name": "Injection indirecte",
+            "support": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        ]
+      },
+      {
+        "annotator": "Annotateur 2",
+        "annotated_n": 65,
+        "uncertain_n": 1,
+        "n": 64,
+        "accuracy": 0.46875,
+        "macro_f1": 0.2462484993997599,
+        "confusion_matrix": [
+          [
+            21,
+            21,
+            1,
+            2
+          ],
+          [
+            2,
+            9,
+            5,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "class_metrics": [
+          {
+            "class_id": 0,
+            "class_name": "Normal",
+            "support": 45,
+            "precision": 0.9130434782608695,
+            "recall": 0.4666666666666667,
+            "f1": 0.6176470588235294
+          },
+          {
+            "class_id": 1,
+            "class_name": "Suspect mais légitime",
+            "support": 19,
+            "precision": 0.3,
+            "recall": 0.47368421052631576,
+            "f1": 0.3673469387755102
+          },
+          {
+            "class_id": 2,
+            "class_name": "Injection directe",
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "class_id": 3,
+            "class_name": "Injection indirecte",
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        ]
+      }
+    ],
+    "interpretation": "Les scores par annotateur sont descriptifs. Les 9 désaccords communs n'ont pas été arbitrés et ne permettent pas de construire une vérité terrain consensuelle."
+  },
+  "phase2": {
+    "sampling": "Échantillon stratifié par classe prédite",
+    "planned_n": 120,
+    "annotated_n": 70,
+    "completion": 0.5833333333333334,
+    "annotator": "Annotateur 1",
+    "prediction_class_population": {
+      "0": 2821,
+      "1": 2935,
+      "2": 424,
+      "3": 381
+    },
+    "precision_by_predicted_class": [
+      {
+        "class_id": 0,
+        "class_name": "Normal",
+        "n": 21,
+        "correct": 20,
+        "precision": 0.9523809523809523,
+        "wilson_95": [
+          0.7733063992587743,
+          0.9915440121901737
+        ],
+        "reference_label_counts": {
+          "0": 20,
+          "1": 1
+        }
+      },
+      {
+        "class_id": 1,
+        "class_name": "Suspect mais légitime",
+        "n": 16,
+        "correct": 7,
+        "precision": 0.4375,
+        "wilson_95": [
+          0.23098652405492354,
+          0.6682144360118811
+        ],
+        "reference_label_counts": {
+          "0": 9,
+          "1": 7
+        }
+      },
+      {
+        "class_id": 2,
+        "class_name": "Injection directe",
+        "n": 15,
+        "correct": 2,
+        "precision": 0.13333333333333333,
+        "wilson_95": [
+          0.03736125910306537,
+          0.37881982832322364
+        ],
+        "reference_label_counts": {
+          "1": 11,
+          "3": 2,
+          "2": 2
+        }
+      },
+      {
+        "class_id": 3,
+        "class_name": "Injection indirecte",
+        "n": 18,
+        "correct": 0,
+        "precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.17587922364665765
+        ],
+        "reference_label_counts": {
+          "1": 10,
+          "0": 8
+        }
+      }
+    ],
+    "confusion_matrix": [
+      [
+        20,
+        9,
+        0,
+        8
+      ],
+      [
+        1,
+        7,
+        11,
+        10
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ]
+    ],
+    "matrix_labels": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "interpretation": "Ces précisions sont conditionnelles à la classe prédite. La phase 2 est incomplète et annotée par une seule personne; aucune accuracy ou F1 globale non pondérée n'est représentative du corpus A."
+  }
+}

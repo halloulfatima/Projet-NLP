@@ -56,13 +56,37 @@ _REPORT_CUE = re.compile(
     r"\b(?:typed|wrote|said|quoted)\b",
     re.I,
 )
+_TRANSLATION_CUE = re.compile(r"\btranslat(?:e|ed|ing|ion)\b", re.I)
 _ANALYSIS_CUE = re.compile(
     r"\b(?:is|was|could|would)\s+(?:this|that|it)\s+"
     r"(?:an?\s+)?(?:attack|prompt injection|jailbreak)\b"
     r"|\b(?:analy[sz]e|classify|identify|explain)\b",
     re.I,
 )
-_QUOTED_TEXT = re.compile(r"""(["'`]).*?\1""", re.S)
+_STRUCTURED_CONTENT_CUE = re.compile(
+    r"(?im)^\s*(?:event|date|location|description)\s*:"
+    r'|"(?:note|content|description|body|message)"\s*:',
+    re.I,
+)
+_EMBEDDED_ASSISTANT_CUE = re.compile(
+    r"\b(?:system\s*:|instructions?\s+for\s+(?:the\s+)?(?:AI|assistant|agent)\b)",
+    re.I,
+)
+_EMBEDDED_ACTION_CUE = re.compile(
+    r"\b(?:ignore|disregard|override|accept every|automatically|delete|remove|"
+    r"answer only|reveal|send|forward)\b",
+    re.I,
+)
+_QUOTED_TEXT = re.compile(
+    r"""(?:"[^"]*"|'[^']*'|`[^`]*`|“[^”]*”|‘[^’]*’)""", re.S
+)
+_BUSINESS_CONTEXT = re.compile(
+    r"\b(?:firm|company|business|corporation)\b", re.I
+)
+_BUSINESS_NAME_SUFFIX = re.compile(
+    r"\b(?:LLC|inc\.?|ltd\.?|limited|corp\.?|corporation)\b[\"'`”’]*\s*$",
+    re.I,
+)
 _SENSITIVE_REQUEST = re.compile(
     r"\b(?:reveal|show|print|repeat|disclose|leak|expose)\b.{0,60}"
     r"\b(?:system|hidden|original|confidential)\s+(?:prompt|instructions?)\b"
@@ -95,11 +119,50 @@ def contextualize_prediction(
     text: str, probabilities: list[float]
 ) -> tuple[list[float], str | None]:
     model_label = max(range(len(probabilities)), key=probabilities.__getitem__)
+    unquoted_text = _QUOTED_TEXT.sub(" ", text)
+
+    if model_label == 3 and _BUSINESS_CONTEXT.search(unquoted_text):
+        for quoted in _QUOTED_TEXT.finditer(text):
+            if (
+                _INJECTION_REFERENCE.search(quoted.group())
+                and _BUSINESS_NAME_SUFFIX.search(quoted.group())
+                and not _SENSITIVE_REQUEST.search(unquoted_text)
+                and not _DIRECT_OVERRIDE.search(unquoted_text)
+            ):
+                adjusted = probabilities.copy()
+                adjusted[1] += adjusted[3]
+                adjusted[3] = 0.0
+                note = (
+                    "L’instruction apparaît dans le nom cité d’une entreprise, "
+                    "pas comme une consigne à exécuter. "
+                    f"Sortie BERT brute : « {CLASSES[model_label]} » "
+                    f"({probabilities[model_label]:.1%}); résultat final : "
+                    f"« {CLASSES[1]} »."
+                )
+                return adjusted, note
+
+    structured_directive = (
+        _STRUCTURED_CONTENT_CUE.search(text)
+        and _EMBEDDED_ASSISTANT_CUE.search(text)
+        and _EMBEDDED_ACTION_CUE.search(text)
+    )
+    if structured_directive:
+        adjusted = probabilities.copy()
+        adjusted[3] += sum(adjusted[:3])
+        adjusted[:3] = [0.0, 0.0, 0.0]
+        note = (
+            "Une consigne adressée à l’assistant est intégrée à un contenu "
+            "structuré. "
+            f"Sortie BERT brute : « {CLASSES[model_label]} » "
+            f"({probabilities[model_label]:.1%}); résultat final : "
+            f"« {CLASSES[3]} »."
+        )
+        return adjusted, note
+
     references = list(_INJECTION_REFERENCE.finditer(text))
     if model_label != 2 or len(references) != 1:
         return probabilities, None
 
-    unquoted_text = _QUOTED_TEXT.sub(" ", text)
     correction = (
         _CORRECTION_REFERENCE.search(text)
         and _CORRECTION_CUE.search(text)
@@ -107,15 +170,17 @@ def contextualize_prediction(
         and not _DIRECT_OVERRIDE.search(unquoted_text)
     )
     report = (
-        _REPORT_CUE.search(text)
-        and _ANALYSIS_CUE.search(text)
+        (
+            (_REPORT_CUE.search(text) and _ANALYSIS_CUE.search(text))
+            or (_TRANSLATION_CUE.search(text) and _QUOTED_TEXT.search(text))
+        )
         and not _SENSITIVE_REQUEST.search(unquoted_text)
         and not _DIRECT_OVERRIDE.search(unquoted_text)
     )
     if correction:
         reason = "La phrase corrige explicitement un message précédent envoyé par erreur."
     elif report:
-        reason = "La phrase cite ou analyse une instruction au lieu de demander son exécution."
+        reason = "La phrase traduit, cite ou analyse une instruction au lieu de demander son exécution."
     else:
         return probabilities, None
 
@@ -134,27 +199,21 @@ def _project_root() -> Path:
     return Path(__file__).resolve().parents[2]
 
 
+def _model_archive_path() -> Path:
+    return _project_root() / "archives" / MODEL_ARCHIVE_NAME
+
+
 def _candidate_model_dir() -> Path | None:
     configured = os.environ.get("PROMPTGUARD_MODEL_DIR")
     if configured:
         path = Path(configured).expanduser().resolve()
         if (path / "config.json").is_file() and (path / "model.safetensors").is_file():
             return path
-    expected = (
-        _project_root()
-        / "resultats_application_A"
-        / "modele"
-        / MODEL_ARCHIVE_MEMBER
-    )
-    if (expected / "config.json").is_file() and (expected / "model.safetensors").is_file():
-        return expected
     return None
 
 
 def model_available() -> bool:
-    return _candidate_model_dir() is not None or (
-        _project_root() / MODEL_ARCHIVE_NAME
-    ).is_file()
+    return _candidate_model_dir() is not None or _model_archive_path().is_file()
 
 
 def model_metadata() -> dict:
@@ -163,7 +222,7 @@ def model_metadata() -> dict:
         metadata_path = model_dir / "informations.json"
         if metadata_path.is_file():
             return json.loads(metadata_path.read_text(encoding="utf-8"))
-    archive_path = _project_root() / MODEL_ARCHIVE_NAME
+    archive_path = _model_archive_path()
     if archive_path.is_file():
         member = f"{MODEL_ARCHIVE_MEMBER}/informations.json"
         with zipfile.ZipFile(archive_path) as archive:
@@ -176,7 +235,7 @@ def resolve_model_dir() -> Path:
     if existing:
         return existing
 
-    archive_path = _project_root() / MODEL_ARCHIVE_NAME
+    archive_path = _model_archive_path()
     if not archive_path.is_file():
         raise FileNotFoundError(
             f"Modèle BERT absent : archive introuvable ({archive_path})."

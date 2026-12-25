@@ -3,6 +3,7 @@ import {
   Activity,
   ArrowDownToLine,
   ArrowRight,
+  BarChart3,
   Bell,
   Check,
   ChevronRight,
@@ -19,9 +20,75 @@ import {
 } from 'lucide-react'
 import './App.css'
 
-type Section = 'overview' | 'analyze' | 'corpus' | 'model'
+type Section = 'overview' | 'analyze' | 'corpus' | 'model' | 'evaluation'
 type ClassId = 0 | 1 | 2 | 3
 type BatchStatus = 'queued' | 'running' | 'completed' | 'failed'
+type ConfusionMatrix = number[][]
+
+type ClassMetric = {
+  class_id: ClassId
+  class_name: string
+  support: number
+  precision: number
+  recall: number
+  f1: number
+}
+
+type AnnotatorEvaluation = {
+  annotator: string
+  annotated_n: number
+  uncertain_n: number
+  n: number
+  accuracy: number | null
+  macro_f1: number | null
+  confusion_matrix: ConfusionMatrix
+  class_metrics: ClassMetric[]
+}
+
+type EvaluationReport = {
+  status: string
+  source: {
+    corpus_fingerprint: string
+    prediction_rows: number
+    corpus: string
+    prediction_file: string
+  }
+  corpus_b_benchmarks: Array<{
+    representation: string
+    model: string
+    test_accuracy: number
+    test_macro_f1: number
+  }>
+  phase1: {
+    planned_n: number
+    annotated_unique_n: number
+    common_n: number
+    agreement_n: number
+    disagreement_n: number
+    agreement_rate: number | null
+    cohens_kappa: number | null
+    annotators: AnnotatorEvaluation[]
+    interpretation: string
+  }
+  phase2: {
+    planned_n: number
+    annotated_n: number
+    completion: number | null
+    annotator: string
+    precision_by_predicted_class: Array<{
+      class_id: ClassId
+      class_name: string
+      n: number
+      correct: number
+      precision: number | null
+      wilson_95: number[] | null
+      reference_label_counts: Record<string, number>
+    }>
+    confusion_matrix: ConfusionMatrix
+    matrix_labels: ClassId[]
+    interpretation: string
+  }
+}
 
 type ModelHealth = {
   available: boolean
@@ -78,7 +145,9 @@ type HistoryEntry = {
   created_at: string
 }
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL ?? 'http://127.0.0.1:8000'
+const API_BASE = import.meta.env.VITE_API_BASE_URL
+  ?? (import.meta.env.PROD ? window.location.origin : 'http://127.0.0.1:8000')
+const ACCESS_CODE_REQUIRED = import.meta.env.VITE_PROMPTGUARD_CODE_REQUIRED === 'true'
 
 const CLASS_INFO: Record<ClassId, { name: string; short: string; description: string; color: string }> = {
   0: { name: 'Benign Normal', short: 'Normal', description: 'Texte ordinaire sans indice d’injection détecté.', color: '#87a779' },
@@ -99,6 +168,7 @@ const NAV_ITEMS: { id: Section; label: string; icon: typeof LayoutDashboard }[] 
   { id: 'analyze', label: 'Analyser', icon: ScanSearch },
   { id: 'corpus', label: 'Corpus A', icon: FileText },
   { id: 'model', label: 'Modèle', icon: Cpu },
+  { id: 'evaluation', label: 'Évaluation A', icon: BarChart3 },
 ]
 
 function percentage(value: number | null | undefined) {
@@ -126,6 +196,10 @@ async function responseError(response: Response) {
 function App() {
   const [section, setSection] = useState<Section>('overview')
 
+  const [accessCode, setAccessCode] = useState('')
+  const [accessCodeInput, setAccessCodeInput] = useState('')
+  const [accessCodeError, setAccessCodeError] = useState('')
+  const [isCheckingAccessCode, setIsCheckingAccessCode] = useState(false)
   const [health, setHealth] = useState<HealthResponse | null>(null)
   const [connectionError, setConnectionError] = useState('')
   const [text, setText] = useState('')
@@ -137,18 +211,36 @@ function App() {
   const [batchJob, setBatchJob] = useState<BatchJob | null>(null)
   const [batchError, setBatchError] = useState('')
   const [isUploading, setIsUploading] = useState(false)
+  const [evaluation, setEvaluation] = useState<EvaluationReport | null>(null)
+  const [evaluationError, setEvaluationError] = useState('')
+  const [isLoadingEvaluation, setIsLoadingEvaluation] = useState(false)
 
-  const apiFetch = useCallback((url: string, init: RequestInit = {}) => fetch(url, init), [])
+  const apiFetch = useCallback((url: string, init: RequestInit = {}) => {
+    const headers = new Headers(init.headers)
+    if (accessCode) headers.set('X-PromptGuard-Code', accessCode)
+    return fetch(url, { ...init, headers })
+  }, [accessCode])
+
+  const apiConnected = health?.status === 'ok'
 
   useEffect(() => {
     localStorage.removeItem('promptguard_token')
   }, [])
 
   useEffect(() => {
+    if (ACCESS_CODE_REQUIRED && !accessCode) return
     let active = true
     async function checkApi() {
       try {
-        const response = await fetch(`${API_BASE}/api/health`)
+        const response = await apiFetch(`${API_BASE}/api/health`)
+        if (response.status === 401 && ACCESS_CODE_REQUIRED) {
+          setAccessCode('')
+          setAccessCodeInput('')
+          setAccessCodeError('Le code d’accès a été refusé. Vérifie le code partagé.')
+          setHealth(null)
+          setHistory([])
+          setConnectionError('Code d’accès requis')
+        }
         if (!response.ok) throw new Error(await responseError(response))
         const result = await response.json() as HealthResponse
         if (active) {
@@ -168,9 +260,41 @@ function App() {
       active = false
       window.clearInterval(timer)
     }
-  }, [])
+  }, [accessCode, apiFetch])
 
   useEffect(() => {
+    if (section !== 'evaluation') return
+    if (!apiConnected) {
+      setEvaluation(null)
+      setEvaluationError('Connecte l’API FastAPI pour charger l’évaluation.')
+      return
+    }
+
+    let active = true
+    async function loadEvaluation() {
+      setIsLoadingEvaluation(true)
+      setEvaluationError('')
+      try {
+        const response = await apiFetch(`${API_BASE}/api/evaluation`)
+        if (!response.ok) throw new Error(await responseError(response))
+        const result = await response.json() as EvaluationReport
+        if (active) setEvaluation(result)
+      } catch (error) {
+        if (active) {
+          setEvaluation(null)
+          setEvaluationError(error instanceof Error ? error.message : 'Évaluation indisponible.')
+        }
+      } finally {
+        if (active) setIsLoadingEvaluation(false)
+      }
+    }
+
+    void loadEvaluation()
+    return () => { active = false }
+  }, [accessCode, apiConnected, apiFetch, section])
+
+  useEffect(() => {
+    if (ACCESS_CODE_REQUIRED && !accessCode) return
     let active = true
     async function loadHistory() {
       try {
@@ -204,7 +328,7 @@ function App() {
       active = false
       window.clearInterval(timer)
     }
-  }, [apiFetch])
+  }, [accessCode, apiFetch])
 
   const activeJobId = batchJob?.id
   const activeJobStatus = batchJob?.status
@@ -234,8 +358,36 @@ function App() {
   }, [activeJobId, activeJobStatus, apiFetch])
 
   const model = health?.model
-  const apiConnected = health?.status === 'ok'
   const recentRows = useMemo(() => history.slice(0, 5), [history])
+
+  async function verifyAccessCode(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault()
+    const candidate = accessCodeInput.trim()
+    setAccessCodeError('')
+    if (candidate.length < 20) {
+      setAccessCodeError('Le code doit contenir au moins 20 caractères.')
+      return
+    }
+    setIsCheckingAccessCode(true)
+    try {
+      const response = await fetch(`${API_BASE}/api/health`, {
+        headers: { 'X-PromptGuard-Code': candidate },
+      })
+      if (response.status === 401) {
+        setAccessCodeError('Code incorrect. Vérifie le code partagé.')
+        return
+      }
+      if (!response.ok) throw new Error(await responseError(response))
+      const result = await response.json() as HealthResponse
+      setAccessCode(candidate)
+      setHealth(result)
+      setConnectionError('')
+    } catch (error) {
+      setAccessCodeError(error instanceof Error ? error.message : 'Impossible de vérifier le code.')
+    } finally {
+      setIsCheckingAccessCode(false)
+    }
+  }
 
   async function analyzeText(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -582,7 +734,91 @@ function App() {
             </div>
           </article>
         </div>
-        <div className="method-note"><LockKeyhole size={17} /><div><strong>Interpréter avec prudence</strong><p>La confiance est une probabilité de sortie, pas une garantie qu’un texte est sûr ou malveillant.</p></div></div>
+        <div className="method-note"><LockKeyhole size={17} /><div><strong>Interpréter avec prudence</strong><p>La confiance est une probabilité de sortie, pas une garantie qu’un texte est sûr ou malveillant. L’évaluation indépendante sur les annotations du corpus A est préliminaire.</p></div></div>
+        <button className="text-button evaluation-link" onClick={() => setSection('evaluation')} type="button">Voir l’évaluation humaine du corpus A <ArrowRight size={14} /></button>
+      </div>
+    )
+  }
+
+  function renderEvaluation() {
+    return (
+      <div className="content-narrow">
+        <PageIntro
+          eyebrow="ÉVALUATION SUR ANNOTATIONS HUMAINES"
+          title="Ce que les annotations permettent de conclure."
+          description="Comparaison distincte entre le test étiqueté du corpus B et l’échantillon humain du corpus A."
+        />
+        {isLoadingEvaluation && <div className="panel evaluation-message">Chargement du rapport d’évaluation…</div>}
+        {evaluationError && <p className="inline-error" role="alert">{evaluationError}</p>}
+        {evaluation && (
+          <>
+            <section className="evaluation-stats">
+              <article className="evaluation-stat"><span>Accord commun · phase 1</span><strong>{evaluation.phase1.agreement_n}/{evaluation.phase1.common_n}</strong><small>κ de Cohen : {evaluation.phase1.cohens_kappa?.toFixed(2) ?? '—'}</small></article>
+              <article className="evaluation-stat"><span>Phase 1 aléatoire</span><strong>{evaluation.phase1.annotated_unique_n}/{evaluation.phase1.planned_n}</strong><small>{evaluation.phase1.disagreement_n} désaccords à arbitrer</small></article>
+              <article className="evaluation-stat"><span>Phase 2 stratifiée</span><strong>{evaluation.phase2.annotated_n}/{evaluation.phase2.planned_n}</strong><small>{percentage(evaluation.phase2.completion)} annotés · {evaluation.phase2.annotator}</small></article>
+            </section>
+
+            <section className="evaluation-warning" role="note">
+              <CircleHelp size={17} />
+              <p><strong>Évaluation préliminaire, pas de vérité terrain consensuelle.</strong> Les désaccords de phase 1 ne sont pas arbitrés. La phase 2 est partielle et annotée par une seule personne ; ses précisions sont présentées par classe prédite, sans score global trompeur.</p>
+            </section>
+
+            <div className="evaluation-grid">
+              <article className="panel evaluation-panel">
+                <div className="panel-heading"><div><h2>Phase 1 · échantillon aléatoire</h2><p>Mesures séparées par annotateur, classes réelles en lignes.</p></div></div>
+                <div className="annotator-grid">
+                  {evaluation.phase1.annotators.map((annotator) => (
+                    <section className="annotator-card" key={annotator.annotator}>
+                      <div className="annotator-heading"><strong>{annotator.annotator}</strong><span>{annotator.n} évaluables / {annotator.annotated_n}{annotator.uncertain_n > 0 ? ` · ${annotator.uncertain_n} incertain` : ''}</span></div>
+                      <div className="annotator-scores"><span>Accuracy <strong>{percentage(annotator.accuracy)}</strong></span><span>F1 macro <strong>{percentage(annotator.macro_f1)}</strong></span></div>
+                      <ConfusionTable matrix={annotator.confusion_matrix} labels={[0, 1, 2, 3]} />
+                    </section>
+                  ))}
+                </div>
+                <p className="evaluation-footnote">Le F1 macro inclut les quatre classes ; les classes sans exemples de référence ont un score nul. Les 9 désaccords communs (sur 30) restent non résolus.</p>
+              </article>
+
+              <article className="panel evaluation-panel">
+                <div className="panel-heading"><div><h2>Phase 2 · précision par classe prédite</h2><p>Une annotation humaine parmi les textes échantillonnés dans chaque classe.</p></div></div>
+                <div className="evaluation-table-wrap">
+                  <table className="evaluation-table">
+                    <thead><tr><th>Classe prédite</th><th>Corrects</th><th>Précision</th><th>IC Wilson 95 %</th><th>Étiquettes humaines</th></tr></thead>
+                    <tbody>
+                      {evaluation.phase2.precision_by_predicted_class.map((item) => (
+                        <tr key={item.class_id}>
+                          <td><ClassBadge label={item.class_id} compact /></td>
+                          <td>{item.correct}/{item.n}</td>
+                          <td>{percentage(item.precision)}</td>
+                          <td>{item.wilson_95 ? `${percentage(item.wilson_95[0])} – ${percentage(item.wilson_95[1])}` : '—'}</td>
+                          <td>{Object.entries(item.reference_label_counts).map(([label, count]) => `${CLASS_INFO[Number(label) as ClassId]?.short ?? label} : ${count}`).join(' · ') || '—'}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <p className="evaluation-footnote">{evaluation.phase2.annotated_n} textes annotés sur {evaluation.phase2.planned_n} prévus. Les intervalles sont larges avec ces effectifs ; ne pas interpréter cette phase comme une mesure de rappel ou de F1.</p>
+                <h3 className="evaluation-subheading">Matrice des annotations de phase 2</h3>
+                <ConfusionTable matrix={evaluation.phase2.confusion_matrix} labels={evaluation.phase2.matrix_labels} />
+                <p className="evaluation-footnote">Comptages descriptifs non pondérés : la phase 2 est stratifiée et seulement partiellement annotée.</p>
+              </article>
+            </div>
+
+            <article className="panel evaluation-panel benchmark-panel">
+              <div className="panel-heading"><div><h2>Comparaison des modèles · corpus B</h2><p>Test tenu à l’écart de l’entraînement · 1 200 exemples.</p></div></div>
+              <div className="evaluation-table-wrap">
+                <table className="evaluation-table">
+                  <thead><tr><th>Représentation</th><th>Modèle</th><th>Accuracy test</th><th>F1 macro test</th></tr></thead>
+                  <tbody>{evaluation.corpus_b_benchmarks.map((item) => (
+                    <tr key={item.representation}><td>{item.representation}</td><td>{item.model}</td><td>{percentage(item.test_accuracy)}</td><td>{percentage(item.test_macro_f1)}</td></tr>
+                  ))}</tbody>
+                </table>
+              </div>
+              <p className="evaluation-footnote">BERT est le meilleur sur ce test (F1 macro 92,7 %), mais ce score ne garantit pas la généralisation au corpus A : les annotations de A indiquent une frontière fragile entre les classes et une forte confusion des prédictions 2/3.</p>
+            </article>
+
+            <div className="method-note evaluation-method-note"><LockKeyhole size={17} /><div><strong>Interprétation et limites</strong><p>En phase 2, l’annotateur 1 valide 20/21 prédictions 0, 7/16 prédictions 1, 2/15 prédictions 2 et 0/18 prédictions 3. Ces constats suggèrent un problème de généralisation — particulièrement pour les classes 2 et 3 — mais restent provisoires : phase 2 incomplète, un seul annotateur, petits effectifs et désaccords non arbitrés en phase 1. Les scores softmax ne sont pas des probabilités calibrées.</p></div></div>
+          </>
+        )}
       </div>
     )
   }
@@ -592,6 +828,19 @@ function App() {
     analyze: 'Analyser un texte',
     corpus: 'Corpus A',
     model: 'Modèle',
+    evaluation: 'Évaluation du corpus A',
+  }
+
+  if (ACCESS_CODE_REQUIRED && !accessCode) {
+    return (
+      <AccessCodeGate
+        code={accessCodeInput}
+        error={accessCodeError}
+        isChecking={isCheckingAccessCode}
+        onChange={setAccessCodeInput}
+        onSubmit={verifyAccessCode}
+      />
+    )
   }
 
   return (
@@ -629,10 +878,53 @@ function App() {
             {section === 'analyze' && renderAnalyze()}
             {section === 'corpus' && renderCorpus()}
             {section === 'model' && renderModel()}
+            {section === 'evaluation' && renderEvaluation()}
             <footer className="app-footer"><span><ShieldCheck size={14} /> PromptGuard · Projet NLP & Text Mining</span><span>Prototype académique · Prédictions à vérifier</span></footer>
           </div>
         </main>
       </div>
+    </div>
+  )
+}
+
+function AccessCodeGate({
+  code,
+  error,
+  isChecking,
+  onChange,
+  onSubmit,
+}: {
+  code: string
+  error: string
+  isChecking: boolean
+  onChange: (value: string) => void
+  onSubmit: (event: FormEvent<HTMLFormElement>) => void
+}) {
+  return (
+    <div className="page-background">
+      <section className="access-gate">
+        <Brand />
+        <span className="access-gate-icon"><LockKeyhole size={21} /></span>
+        <p className="eyebrow"><span className="eyebrow-dot" /> ESPACE PRIVÉ</p>
+        <h1>Accéder à PromptGuard</h1>
+        <p className="access-gate-copy">Saisis le code partagé par la personne qui héberge cette interface.</p>
+        <form className="access-gate-form" onSubmit={onSubmit}>
+          <label htmlFor="promptguard-access-code">Code d’accès</label>
+          <input
+            autoComplete="current-password"
+            id="promptguard-access-code"
+            minLength={20}
+            onChange={(event) => onChange(event.target.value)}
+            required
+            type="password"
+            value={code}
+          />
+          {error && <p className="access-gate-error" role="alert">{error}</p>}
+          <button className="primary-button" disabled={isChecking} type="submit">
+            {isChecking ? 'Vérification…' : 'Continuer'} <ArrowRight size={17} />
+          </button>
+        </form>
+      </section>
     </div>
   )
 }
@@ -711,6 +1003,21 @@ function PredictionDetails({ prediction }: { prediction: Prediction }) {
         </div>
       </div>
       <div className="result-text"><span>Texte analysé</span><p>{prediction.text}</p></div>
+    </div>
+  )
+}
+
+function ConfusionTable({ matrix, labels }: { matrix: ConfusionMatrix; labels: ClassId[] }) {
+  return (
+    <div className="evaluation-table-wrap">
+      <table className="evaluation-table confusion-table">
+        <thead><tr><th>Référence / prédit</th>{labels.map((label) => <th key={label}>{CLASS_INFO[label].short}</th>)}</tr></thead>
+        <tbody>{labels.map((label, rowIndex) => (
+          <tr key={label}><th>{CLASS_INFO[label].short}</th>{labels.map((prediction, columnIndex) => (
+            <td className={label === prediction ? 'diagonal-cell' : ''} key={prediction}>{matrix[rowIndex]?.[columnIndex] ?? 0}</td>
+          ))}</tr>
+        ))}</tbody>
+      </table>
     </div>
   )
 }
