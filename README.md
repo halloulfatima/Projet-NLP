@@ -113,3 +113,7 @@ Les archives fournissent des instantanés des corpus et résultats utilisés dan
 ### Annotations du corpus A
 
 Les fichiers et leur provenance sont décrits dans [`datasets/annotations_corpus_A/README.md`](datasets/annotations_corpus_A/README.md). Le notebook est rangé dans `notebooks/annotation_corpus_A/`; les exports ZIP sont dans `archives/annotations_corpus_A/`. Les annotations extraites ne remplacent pas les prédictions : elles servent de référence humaine provisoire pour le rapport de l'étape 7.
+
+### Modèles entraînés
+L'archive `modeles_injection_prompt.zip` (~397 Mo) est disponible dans l'onglet **Releases** de ce dépôt :
+- [Télécharger modeles_injection_prompt.zip](https://github.com/halloulfatima/Projet-NLP/releases/latest)
