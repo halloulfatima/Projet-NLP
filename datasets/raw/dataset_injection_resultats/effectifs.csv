@@ -1,0 +1,5 @@
+label,classe,lignes
+0,Benign Normal,3000
+1,Benign Adversarial-Looking,3000
+2,Direct Prompt Injection,3000
+3,Indirect Prompt Injection,3000

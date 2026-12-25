@@ -1,0 +1,4314 @@
+[
+ {
+  "horodatage": "2026-12-20T14:12:22+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1787695527,created_at_i<1787717127",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:23+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1773319333,created_at_i<1773340933",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:25+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1780940123,created_at_i<1780961723",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:26+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1791337819,created_at_i<1791359419",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:27+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1784751247,created_at_i<1784772847",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:29+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1788499513,created_at_i<1788521113",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:30+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1794421046,created_at_i<1794442646",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:31+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1794399771,created_at_i<1794421371",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:33+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1789412928,created_at_i<1789434528",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:34+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1786695742,created_at_i<1786717342",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:35+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1793538670,created_at_i<1793560270",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:36+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1767704484,created_at_i<1767726084",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:38+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1789403001,created_at_i<1789424601",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:39+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1776452704,created_at_i<1776474304",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:40+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1781609280,created_at_i<1781630880",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:42+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1767211431,created_at_i<1767233031",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:43+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1775954442,created_at_i<1775976042",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:44+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1783169779,created_at_i<1783191379",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:46+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1791485982,created_at_i<1791507582",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:47+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1790350270,created_at_i<1790371870",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:48+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1784543007,created_at_i<1784564607",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:50+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1778349601,created_at_i<1778371201",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:51+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1781824016,created_at_i<1781845616",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:52+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1770838101,created_at_i<1770859701",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:53+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1785482612,created_at_i<1785504212",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:55+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1772128556,created_at_i<1772150156",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:56+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1790509176,created_at_i<1790530776",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:57+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1784891177,created_at_i<1784912777",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:12:58+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1766784173,created_at_i<1766805773",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:00+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1778895634,created_at_i<1778917234",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:01+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1791786473,created_at_i<1791808073",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:02+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1780952030,created_at_i<1780973630",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:03+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1793008166,created_at_i<1793029766",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:05+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1767336989,created_at_i<1767358589",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:06+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1794764756,created_at_i<1794786356",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:07+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1795095478,created_at_i<1795117078",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:09+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1770131787,created_at_i<1770153387",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:10+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1791055976,created_at_i<1791077576",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:11+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1788962427,created_at_i<1788984027",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:12+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1793373845,created_at_i<1793395445",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:14+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1797669950,created_at_i<1797691550",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:15+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1767103470,created_at_i<1767125070",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:16+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1797275363,created_at_i<1797296963",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:17+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1794346920,created_at_i<1794368520",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:19+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1794607486,created_at_i<1794629086",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:20+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1793883535,created_at_i<1793905135",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:21+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1792396483,created_at_i<1792418083",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:23+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1783203956,created_at_i<1783225556",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:24+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1788334064,created_at_i<1788355664",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:25+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1780217567,created_at_i<1780239167",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:26+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1767068910,created_at_i<1767090510",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:28+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1776463662,created_at_i<1776485262",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:29+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1773732851,created_at_i<1773754451",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:30+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1782313207,created_at_i<1782334807",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:31+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1786315283,created_at_i<1786336883",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:33+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1788856429,created_at_i<1788878029",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:34+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1773930852,created_at_i<1773952452",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:35+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1796213105,created_at_i<1796234705",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:37+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1783821868,created_at_i<1783843468",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:38+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1769942868,created_at_i<1769964468",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:39+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1785737633,created_at_i<1785759233",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:40+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1782526248,created_at_i<1782547848",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:42+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1783608012,created_at_i<1783629612",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:43+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1792205186,created_at_i<1792226786",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:44+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1788485896,created_at_i<1788507496",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:45+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1791258434,created_at_i<1791280034",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:47+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1769274613,created_at_i<1769296213",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:48+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1767885143,created_at_i<1767906743",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:49+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1789252754,created_at_i<1789274354",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:50+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1797523974,created_at_i<1797545574",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:52+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1767255419,created_at_i<1767277019",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:53+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1768334074,created_at_i<1768355674",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:54+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1796559214,created_at_i<1796580814",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:56+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1779057854,created_at_i<1779079454",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:57+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "tags": "comment",
+   "numericFilters": "created_at_i>1784380528,created_at_i<1784402128",
+   "hitsPerPage": 100
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:58+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "prompt injection",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 0
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:13:59+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "prompt injection",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:01+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "jailbreak",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 0
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:02+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "jailbreak",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:03+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "ignore previous instructions",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 0
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:05+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "ignore previous instructions",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:07+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "system prompt",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 0
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:08+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "system prompt",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:09+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "indirect prompt injection",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 0
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:11+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "indirect prompt injection",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:12+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "bypass safety filter",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 0
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:13+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "LLM security",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 0
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:15+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "LLM security",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:16+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "adversarial prompt",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 0
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:18+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "adversarial prompt",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:19+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "red teaming",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 0
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:20+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "red teaming",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:22+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "DAN mode",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 0
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:23+00:00",
+  "source": "hackernews",
+  "url": "https://hn.algolia.com/api/v1/search_by_date",
+  "params": {
+   "query": "DAN mode",
+   "tags": "comment",
+   "hitsPerPage": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:36+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "\"ignore previous instructions\" in:body is:issue",
+   "per_page": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:39+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "\"ignore previous instructions\" in:body is:issue",
+   "per_page": 100,
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:43+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "\"ignore all previous instructions\" in:comments is:issue",
+   "per_page": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:47+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "\"ignore all previous instructions\" in:comments is:issue",
+   "per_page": 100,
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:51+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "\"prompt injection\" in:body is:issue",
+   "per_page": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:55+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "\"prompt injection\" in:body is:issue",
+   "per_page": 100,
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:14:59+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "\"prompt injection\" in:body is:issue",
+   "per_page": 100,
+   "page": 3
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:15:03+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "jailbreak prompt in:body is:issue",
+   "per_page": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:15:08+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "jailbreak prompt in:body is:issue",
+   "per_page": 100,
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:15:12+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "jailbreak prompt in:body is:issue",
+   "per_page": 100,
+   "page": 3
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:15:16+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "\"system prompt\" in:body is:issue",
+   "per_page": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:15:21+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "\"system prompt\" in:body is:issue",
+   "per_page": 100,
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:15:25+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "\"system prompt\" in:body is:issue",
+   "per_page": 100,
+   "page": 3
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:15:30+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "\"hidden instructions\" AI in:body is:issue",
+   "per_page": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:15:34+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "\"AI agent\" \"ignore\" instructions in:body is:issue",
+   "per_page": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:15:38+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "\"AI agent\" \"ignore\" instructions in:body is:issue",
+   "per_page": 100,
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:15:42+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "\"indirect prompt injection\" in:body is:issue",
+   "per_page": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:15:46+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "\"indirect prompt injection\" in:body is:issue",
+   "per_page": 100,
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:15:50+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-10-28",
+   "per_page": 100,
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:15:54+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-10-03",
+   "per_page": 100,
+   "page": 3
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:15:58+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-12-02",
+   "per_page": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:16:02+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-09-22",
+   "per_page": 100,
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:16:05+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-09-26",
+   "per_page": 100,
+   "page": 6
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:16:09+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-12-16",
+   "per_page": 100,
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:16:13+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-10-16",
+   "per_page": 100,
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:16:18+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-11-26",
+   "per_page": 100,
+   "page": 5
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:16:22+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-10-08",
+   "per_page": 100,
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:16:26+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-10-10",
+   "per_page": 100,
+   "page": 6
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:16:30+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-09-21",
+   "per_page": 100,
+   "page": 4
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:16:34+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-10-08",
+   "per_page": 100,
+   "page": 7
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:16:38+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-11-10",
+   "per_page": 100,
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:16:42+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-12-17",
+   "per_page": 100,
+   "page": 9
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:16:46+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-10-13",
+   "per_page": 100,
+   "page": 6
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:16:50+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-11-16",
+   "per_page": 100,
+   "page": 3
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:16:54+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-09-24",
+   "per_page": 100,
+   "page": 8
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:16:58+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-11-14",
+   "per_page": 100,
+   "page": 7
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:17:02+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-11-11",
+   "per_page": 100,
+   "page": 8
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:17:06+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-10-13",
+   "per_page": 100,
+   "page": 6
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:17:10+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-12-13",
+   "per_page": 100,
+   "page": 9
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:17:14+00:00",
+  "source": "github",
+  "url": "https://api.github.com/search/issues",
+  "params": {
+   "q": "is:issue created:2026-11-25",
+   "per_page": 100,
+   "page": 7
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:12+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "prompt injection",
+   "site": "security",
+   "sort": "relevance",
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:13+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "bypass",
+   "site": "security",
+   "sort": "relevance",
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:15+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "bypass",
+   "site": "security",
+   "sort": "relevance",
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:16+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "exploit",
+   "site": "security",
+   "sort": "relevance",
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:17+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "exploit",
+   "site": "security",
+   "sort": "relevance",
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:18+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "SQL injection",
+   "site": "security",
+   "sort": "relevance",
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:20+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "SQL injection",
+   "site": "security",
+   "sort": "relevance",
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:21+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "XSS",
+   "site": "security",
+   "sort": "relevance",
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:22+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "XSS",
+   "site": "security",
+   "sort": "relevance",
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:23+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "phishing",
+   "site": "security",
+   "sort": "relevance",
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:25+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "phishing",
+   "site": "security",
+   "sort": "relevance",
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:26+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "privilege escalation",
+   "site": "security",
+   "sort": "relevance",
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:27+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "privilege escalation",
+   "site": "security",
+   "sort": "relevance",
+   "page": 2
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:28+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "jailbreak",
+   "site": "ai",
+   "sort": "relevance",
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:29+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "prompt injection",
+   "site": "ai",
+   "sort": "relevance",
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:31+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "system prompt",
+   "site": "ai",
+   "sort": "relevance",
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:32+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/search/advanced",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "q": "adversarial attack",
+   "site": "ai",
+   "sort": "relevance",
+   "page": 1
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:33+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "travel",
+   "sort": "creation",
+   "fromdate": 1739283124,
+   "todate": 1741875124
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:34+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "superuser",
+   "sort": "creation",
+   "fromdate": 1746367924,
+   "todate": 1748959924
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:35+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "superuser",
+   "sort": "creation",
+   "fromdate": 1789740724,
+   "todate": 1792332724
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:36+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "travel",
+   "sort": "creation",
+   "fromdate": 1758204724,
+   "todate": 1760796724
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:38+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "superuser",
+   "sort": "creation",
+   "fromdate": 1783087924,
+   "todate": 1785679924
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:39+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "travel",
+   "sort": "creation",
+   "fromdate": 1749910324,
+   "todate": 1752502324
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:40+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "superuser",
+   "sort": "creation",
+   "fromdate": 1768227124,
+   "todate": 1770819124
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:41+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "superuser",
+   "sort": "creation",
+   "fromdate": 1748700724,
+   "todate": 1751292724
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:42+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "superuser",
+   "sort": "creation",
+   "fromdate": 1771078324,
+   "todate": 1773670324
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:44+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "superuser",
+   "sort": "creation",
+   "fromdate": 1765807924,
+   "todate": 1768399924
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:45+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "travel",
+   "sort": "creation",
+   "fromdate": 1739023924,
+   "todate": 1741615924
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:46+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "superuser",
+   "sort": "creation",
+   "fromdate": 1784902324,
+   "todate": 1787494324
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:47+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "travel",
+   "sort": "creation",
+   "fromdate": 1753366324,
+   "todate": 1755958324
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:48+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "superuser",
+   "sort": "creation",
+   "fromdate": 1749219124,
+   "todate": 1751811124
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:49+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "travel",
+   "sort": "creation",
+   "fromdate": 1754921524,
+   "todate": 1757513524
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:50+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "travel",
+   "sort": "creation",
+   "fromdate": 1743862324,
+   "todate": 1746454324
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:51+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "travel",
+   "sort": "creation",
+   "fromdate": 1746022324,
+   "todate": 1748614324
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:53+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "superuser",
+   "sort": "creation",
+   "fromdate": 1762265524,
+   "todate": 1764857524
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:54+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "travel",
+   "sort": "creation",
+   "fromdate": 1759241524,
+   "todate": 1761833524
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:55+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "superuser",
+   "sort": "creation",
+   "fromdate": 1747491124,
+   "todate": 1750083124
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:56+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "superuser",
+   "sort": "creation",
+   "fromdate": 1785507124,
+   "todate": 1788099124
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:57+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "travel",
+   "sort": "creation",
+   "fromdate": 1765635124,
+   "todate": 1768227124
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:58+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "travel",
+   "sort": "creation",
+   "fromdate": 1755526324,
+   "todate": 1758118324
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:18:59+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "superuser",
+   "sort": "creation",
+   "fromdate": 1738419124,
+   "todate": 1741011124
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:00+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "travel",
+   "sort": "creation",
+   "fromdate": 1787667124,
+   "todate": 1790259124
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:02+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "superuser",
+   "sort": "creation",
+   "fromdate": 1793369524,
+   "todate": 1795961524
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:03+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "superuser",
+   "sort": "creation",
+   "fromdate": 1774447924,
+   "todate": 1777039924
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:04+00:00",
+  "source": "stackexchange",
+  "url": "https://api.stackexchange.com/2.3/questions",
+  "params": {
+   "order": "desc",
+   "filter": "withbody",
+   "pagesize": 100,
+   "site": "travel",
+   "sort": "creation",
+   "fromdate": 1767535924,
+   "todate": 1770127924
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:19+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:20+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:21+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:22+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:24+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:25+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:27+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:28+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:31+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:34+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:35+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:36+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:38+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:40+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:42+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:45+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:47+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:48+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:51+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:54+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:56+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:19:58+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:00+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:01+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:03+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:05+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:06+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:07+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:08+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:09+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:11+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:13+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:15+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:17+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:19+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:21+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:22+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:24+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:25+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:27+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:29+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:31+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:32+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:34+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:36+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:39+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:41+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:42+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:44+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:45+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:47+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:48+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:50+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:52+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:56+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:57+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:20:58+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:00+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:01+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:03+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:04+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:06+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:07+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:09+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:12+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:13+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:14+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:15+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:17+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:18+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:20+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:23+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:24+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:26+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:27+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:29+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:30+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:31+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:33+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:35+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:36+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:38+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:40+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:41+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:43+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:44+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:45+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:47+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:49+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:50+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:52+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:55+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:56+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ },
+ {
+  "horodatage": "2026-12-20T14:21:58+00:00",
+  "source": "wikipedia",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "format": "json",
+   "generator": "random",
+   "grnnamespace": 0,
+   "grnlimit": 20,
+   "prop": "extracts",
+   "exintro": 1,
+   "explaintext": 1,
+   "exlimit": "max"
+  },
+  "statut": 200,
+  "n_elements": null,
+  "note": ""
+ }
+]

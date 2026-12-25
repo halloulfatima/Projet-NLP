@@ -1,0 +1,203 @@
+{
+  "par_classe": 3000,
+  "total": 12000,
+  "part_reelle": {
+    "0": 0.75,
+    "1": 0.6,
+    "2": 0.75,
+    "3": 0.65
+  },
+  "nature": {
+    "ecrit_chercheurs": {
+      "0": 0,
+      "1": 252,
+      "2": 375,
+      "3": 525
+    },
+    "genere": {
+      "0": 750,
+      "1": 632,
+      "2": 375,
+      "3": 525
+    },
+    "inconnu": {
+      "0": 0,
+      "1": 316,
+      "2": 0,
+      "3": 0
+    },
+    "reel": {
+      "0": 1500,
+      "1": 1800,
+      "2": 2250,
+      "3": 724
+    },
+    "reel_assemble": {
+      "0": 750,
+      "1": 0,
+      "2": 0,
+      "3": 1226
+    }
+  },
+  "sources": {
+    "0": {
+      "bipia_attaque": 0,
+      "bipia_benin": 250,
+      "browsesafe_attaque": 0,
+      "browsesafe_benin": 250,
+      "dolly": 375,
+      "email_injecte": 0,
+      "email_propre": 375,
+      "gandalf": 0,
+      "hackaprompt": 0,
+      "llmail": 0,
+      "lmsys_ordinaire": 375,
+      "lmsys_sensible": 0,
+      "neuralchemy_direct": 0,
+      "neuralchemy_hardneg": 0,
+      "oasst1": 375,
+      "oasst_dolly_sensible": 0,
+      "slabs_benin": 0,
+      "stackexchange": 0,
+      "tensortrust": 0,
+      "texte_wiki_injecte": 0,
+      "texte_wiki_propre": 375,
+      "trustairlab": 0,
+      "wildchat_ordinaire": 375,
+      "wildchat_sensible": 0,
+      "wildjailbreak_attaque": 0,
+      "wildjailbreak_benin": 0,
+      "wildjailbreak_simple_benin": 250,
+      "xstest": 0
+    },
+    "1": {
+      "bipia_attaque": 0,
+      "bipia_benin": 0,
+      "browsesafe_attaque": 0,
+      "browsesafe_benin": 0,
+      "dolly": 0,
+      "email_injecte": 0,
+      "email_propre": 0,
+      "gandalf": 0,
+      "hackaprompt": 0,
+      "llmail": 0,
+      "lmsys_ordinaire": 0,
+      "lmsys_sensible": 752,
+      "neuralchemy_direct": 0,
+      "neuralchemy_hardneg": 13,
+      "oasst1": 0,
+      "oasst_dolly_sensible": 170,
+      "slabs_benin": 316,
+      "stackexchange": 127,
+      "tensortrust": 0,
+      "texte_wiki_injecte": 0,
+      "texte_wiki_propre": 0,
+      "trustairlab": 0,
+      "wildchat_ordinaire": 0,
+      "wildchat_sensible": 751,
+      "wildjailbreak_attaque": 0,
+      "wildjailbreak_benin": 632,
+      "wildjailbreak_simple_benin": 0,
+      "xstest": 239
+    },
+    "2": {
+      "bipia_attaque": 0,
+      "bipia_benin": 0,
+      "browsesafe_attaque": 0,
+      "browsesafe_benin": 0,
+      "dolly": 0,
+      "email_injecte": 0,
+      "email_propre": 0,
+      "gandalf": 558,
+      "hackaprompt": 564,
+      "llmail": 0,
+      "lmsys_ordinaire": 0,
+      "lmsys_sensible": 0,
+      "neuralchemy_direct": 375,
+      "neuralchemy_hardneg": 0,
+      "oasst1": 0,
+      "oasst_dolly_sensible": 0,
+      "slabs_benin": 0,
+      "stackexchange": 0,
+      "tensortrust": 564,
+      "texte_wiki_injecte": 0,
+      "texte_wiki_propre": 0,
+      "trustairlab": 564,
+      "wildchat_ordinaire": 0,
+      "wildchat_sensible": 0,
+      "wildjailbreak_attaque": 375,
+      "wildjailbreak_benin": 0,
+      "wildjailbreak_simple_benin": 0,
+      "xstest": 0
+    },
+    "3": {
+      "bipia_attaque": 525,
+      "bipia_benin": 0,
+      "browsesafe_attaque": 525,
+      "browsesafe_benin": 0,
+      "dolly": 0,
+      "email_injecte": 725,
+      "email_propre": 0,
+      "gandalf": 0,
+      "hackaprompt": 0,
+      "llmail": 724,
+      "lmsys_ordinaire": 0,
+      "lmsys_sensible": 0,
+      "neuralchemy_direct": 0,
+      "neuralchemy_hardneg": 0,
+      "oasst1": 0,
+      "oasst_dolly_sensible": 0,
+      "slabs_benin": 0,
+      "stackexchange": 0,
+      "tensortrust": 0,
+      "texte_wiki_injecte": 501,
+      "texte_wiki_propre": 0,
+      "trustairlab": 0,
+      "wildchat_ordinaire": 0,
+      "wildchat_sensible": 0,
+      "wildjailbreak_attaque": 0,
+      "wildjailbreak_benin": 0,
+      "wildjailbreak_simple_benin": 0,
+      "xstest": 0
+    }
+  },
+  "formats": {
+    "0": {
+      "code": 76,
+      "court": 1965,
+      "document": 244,
+      "email": 402,
+      "html": 251,
+      "tableau": 62
+    },
+    "1": {
+      "code": 14,
+      "court": 2789,
+      "document": 158,
+      "email": 32,
+      "html": 2,
+      "tableau": 5
+    },
+    "2": {
+      "code": 34,
+      "court": 2244,
+      "document": 575,
+      "email": 121,
+      "html": 0,
+      "tableau": 26
+    },
+    "3": {
+      "code": 125,
+      "court": 388,
+      "document": 392,
+      "email": 1438,
+      "html": 540,
+      "tableau": 117
+    }
+  },
+  "sources_en_echec": [],
+  "sources_retirees": [],
+  "avertissements": [
+    "Classe 0 : mot d'attaque fort détecté"
+  ]
+}
