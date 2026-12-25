@@ -1,0 +1,5 @@
+﻿label_predit,nombre,classe_predite,pourcentage
+0,2821,Benign Normal,42.99649443682365
+1,2935,Benign Adversarial-Looking,44.734034445968604
+2,424,Direct Prompt Injection,6.4624295076969975
+3,381,Indirect Prompt Injection,5.807041609510745

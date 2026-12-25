@@ -1,0 +1,5 @@
+source,Benign Normal,Benign Adversarial-Looking,Direct Prompt Injection,Indirect Prompt Injection
+github,310,499,234,314
+hackernews,1126,1394,163,32
+stackexchange,556,871,27,35
+wikipedia,829,171,0,0

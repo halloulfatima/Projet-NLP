@@ -1,0 +1,7 @@
+﻿etape,avant,apres,retires,detail
+chargement,12000,12000,0,
+valeurs manquantes,12000,12000,0,"(NaN=0, vides=0, étiquettes invalides=0)"
+doublons exacts,12000,12000,0,"(textes ambigus entre classes=0, doublons simples=0)"
+doublons normalisés (avant nettoyage),12000,12000,0,"(textes ambigus entre classes=0, doublons simples=0)"
+doublons après nettoyage,12000,11992,8,"(textes ambigus entre classes=2, doublons simples=6)"
+découpage,11992,11992,0,"(80 % train / 10 % validation / 10 % test, par groupes)"

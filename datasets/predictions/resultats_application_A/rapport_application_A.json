@@ -1,0 +1,51 @@
+{
+  "modele": "Fine-tuning",
+  "representation": "BERT",
+  "dossier_modele": "1_MEILLEUR_modele_BERT_Fine_tuning",
+  "appareil": "cpu",
+  "nombre_textes": 6561,
+  "distribution": [
+    {
+      "label_predit": 0,
+      "nombre": 2821,
+      "classe_predite": "Benign Normal",
+      "pourcentage": 42.99649443682365
+    },
+    {
+      "label_predit": 1,
+      "nombre": 2935,
+      "classe_predite": "Benign Adversarial-Looking",
+      "pourcentage": 44.734034445968604
+    },
+    {
+      "label_predit": 2,
+      "nombre": 424,
+      "classe_predite": "Direct Prompt Injection",
+      "pourcentage": 6.4624295076969975
+    },
+    {
+      "label_predit": 3,
+      "nombre": 381,
+      "classe_predite": "Indirect Prompt Injection",
+      "pourcentage": 5.807041609510745
+    }
+  ],
+  "confiance_moyenne": 0.9001259269863435,
+  "confiance_mediane": 0.9751795,
+  "classes": {
+    "0": "Benign Normal",
+    "1": "Benign Adversarial-Looking",
+    "2": "Direct Prompt Injection",
+    "3": "Indirect Prompt Injection"
+  },
+  "metriques_test_corpus_B": {
+    "accuracy": 0.9266666666666666,
+    "precision": 0.9271019985000307,
+    "rappel": 0.9266666666666667,
+    "f1_macro": 0.9268312351901185
+  },
+  "note": "Le corpus A ne contient pas d?etiquettes de reference. Les classes restent des predictions, pas une evaluation de precision, rappel ou F1. La colonne a_verifier signale des changements de domaine ou l?absence d?indicateurs heuristiques; elle ne confirme pas une erreur. Les scores bruts BERT sont conserves dans prob_bert_brute_0 a prob_bert_brute_3 et confiance_bert_brute.",
+  "confiance_bert_brute_moyenne": 0.9000672304176193,
+  "nombre_ajustements_contextuels": 4,
+  "nombre_a_verifier": 339
+}

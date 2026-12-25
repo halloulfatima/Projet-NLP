@@ -1,0 +1,198 @@
+{
+  "seed": 42,
+  "modele_spacy": "en_core_web_sm",
+  "modele_tokenizer": "bert-base-uncased",
+  "mode_nombres": "jeton",
+  "seuil_groupe": 0.85,
+  "longueur_max_bert": 512,
+  "longueur_sequence_lstm_gru": 422,
+  "representations": {
+    "colonne_bow": "lemmes_sans_mv_reduit",
+    "colonne_tokens": "tokens",
+    "dim_embeddings": 100,
+    "epoques": {
+      "word2vec": 15,
+      "fasttext": 10,
+      "doc2vec": 30
+    },
+    "glove": "glove-wiki-gigaword-100",
+    "bert": "bert-base-uncased",
+    "sbert": "all-MiniLM-L6-v2",
+    "longueur_rep_bert": 256,
+    "calculees": [
+      "TF-IDF",
+      "Word2Vec",
+      "BERT"
+    ],
+    "echecs": {}
+  },
+  "versions": {
+    "python": "3.13.18",
+    "spacy": "3.8.21",
+    "nltk": "3.10.4",
+    "scikit-learn": "1.10.0",
+    "pandas": "3.1.2"
+  },
+  "effectifs": {
+    "total": 11992,
+    "par_classe": {
+      "0": 2998,
+      "1": 2997,
+      "2": 2998,
+      "3": 2999
+    },
+    "par_ensemble": {
+      "train": 9592,
+      "validation": 1200,
+      "test": 1200
+    }
+  },
+  "mots_vides": {
+    "standard": 326,
+    "reduite": 273,
+    "proteges": [
+      "above",
+      "after",
+      "again",
+      "against",
+      "all",
+      "any",
+      "anything",
+      "before",
+      "below",
+      "call",
+      "can",
+      "cannot",
+      "did",
+      "do",
+      "does",
+      "down",
+      "every",
+      "everything",
+      "first",
+      "from",
+      "get",
+      "give",
+      "go",
+      "keep",
+      "make",
+      "must",
+      "neither",
+      "never",
+      "no",
+      "none",
+      "nor",
+      "not",
+      "nothing",
+      "now",
+      "off",
+      "only",
+      "out",
+      "over",
+      "please",
+      "put",
+      "say",
+      "should",
+      "show",
+      "take",
+      "then",
+      "under",
+      "up",
+      "will",
+      "you",
+      "your",
+      "yours",
+      "yourself",
+      "yourselves"
+    ]
+  },
+  "vocabulaire_par_version": {
+    "brut": 48302,
+    "minimal": 47687,
+    "classique": 45341,
+    "tokens (spaCy)": 49754,
+    "lemmes": 43222,
+    "racines": 38498,
+    "sans mots vides (standard)": 49455,
+    "sans mots vides (réduite)": 49507
+  },
+  "comparaison_representations": [
+    {
+      "représentation": "TF-IDF",
+      "famille": "creuse",
+      "dimension": 47396,
+      "type": "creuse",
+      "densité": "0.2%",
+      "mémoire (Mo)": 7.1,
+      "temps (s)": 2,
+      "silhouette": 0.011,
+      "contraste": 0.093
+    },
+    {
+      "représentation": "Word2Vec",
+      "famille": "dense",
+      "dimension": 100,
+      "type": "dense",
+      "densité": "100.0%",
+      "mémoire (Mo)": 3.8,
+      "temps (s)": 160,
+      "silhouette": 0.055,
+      "contraste": 0.031
+    },
+    {
+      "représentation": "BERT",
+      "famille": "contextuelle",
+      "dimension": 768,
+      "type": "dense",
+      "densité": "100.0%",
+      "mémoire (Mo)": 29.5,
+      "temps (s)": 34,
+      "silhouette": 0.003,
+      "contraste": 0.038
+    }
+  ],
+  "journal": [
+    {
+      "etape": "chargement",
+      "avant": 12000,
+      "apres": 12000,
+      "retires": 0,
+      "detail": ""
+    },
+    {
+      "etape": "valeurs manquantes",
+      "avant": 12000,
+      "apres": 12000,
+      "retires": 0,
+      "detail": "(NaN=0, vides=0, étiquettes invalides=0)"
+    },
+    {
+      "etape": "doublons exacts",
+      "avant": 12000,
+      "apres": 12000,
+      "retires": 0,
+      "detail": "(textes ambigus entre classes=0, doublons simples=0)"
+    },
+    {
+      "etape": "doublons normalisés (avant nettoyage)",
+      "avant": 12000,
+      "apres": 12000,
+      "retires": 0,
+      "detail": "(textes ambigus entre classes=0, doublons simples=0)"
+    },
+    {
+      "etape": "doublons après nettoyage",
+      "avant": 12000,
+      "apres": 11992,
+      "retires": 8,
+      "detail": "(textes ambigus entre classes=2, doublons simples=6)"
+    },
+    {
+      "etape": "découpage",
+      "avant": 11992,
+      "apres": 11992,
+      "retires": 0,
+      "detail": "(80 % train / 10 % validation / 10 % test, par groupes)"
+    }
+  ]
+}
