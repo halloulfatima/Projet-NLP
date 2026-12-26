@@ -1,5 +1,9 @@
 # PromptGuard — détection d’injection de prompt
 
+**Réalisée par :**
+- Fatima HALLOUL
+- Chaymae HICHAMI-ALAOUI
+
 Projet NLP de classification de textes en quatre catégories :
 
 | Classe | Description |
@@ -14,18 +18,24 @@ Le projet comprend les notebooks de collecte, de préparation des corpus, de rep
 ## Contenu du dépôt
 
 - `interface_web/` : interface et API de PromptGuard.
-- Les fichiers `.ipynb` à la racine : collecte, prétraitement, entraînement et application sur le corpus A.
-- `notebooks/annotation_corpus_A/` : notebook d'annotation manuelle à deux annotateurs du corpus A.
+- `notebooks/creation_dataset/` : construction du dataset global à quatre classes.
+- `notebooks/pretraitement/` : préparation et représentations du corpus B.
+- `notebooks/entrainement/` : entraînement et comparaison des trois modèles du corpus B.
+- `notebooks/corpus_A/` : collecte, prétraitement et application du modèle sur le corpus A.
+- `notebooks/annotation_corpus_A/` : notebook d'annotation manuelle et sa copie source.
+- `notebooks/evaluation_corpus_A/` : notebook d'évaluation adapté au projet. Le notebook source reçu est conservé localement et exclu de la publication.
 - `archives/` : toutes les archives ZIP, dont les jeux de données, les résultats et le modèle.
+- `archives/dataset_injection_resultats.zip` : archive source du dataset à quatre classes.
 - `archives/annotations_corpus_A/` : exports ZIP d'annotation du corpus A, classés par annotateur et phase.
 - `datasets/annotations_corpus_A/entrees_evaluation/` : étiquettes, clé d'échantillonnage et prédictions utilisées pour l'évaluation.
 - `datasets/annotations_corpus_A/rapports/` : rapport lisible de l'étape 7.
+- `datasets/annotations_corpus_A/rapports/evaluation_BERT_corpus_A/` : sorties de l'évaluation complémentaire, séparées entre le notebook fourni et le notebook adapté.
 - `interface_web/backend/rapport_evaluation_corpus_A.json` : résultats structurés chargés par l'interface.
 - `interface_web/backend/evaluer_annotations_corpus_A.py` : calcul reproductible des métriques d'annotation.
 - `datasets/raw/corpus_A_collecte/` : corpus A avant prétraitement.
 - `datasets/raw/dataset_injection_resultats/` : dataset source annoté en quatre classes.
 - `datasets/processed/corpus_A_pretraite/` et `datasets/processed/corpus_pretraite/` : corpus préparés et découpages train/validation/test.
-- `datasets/representations/representations/` : matrices, séquences et embeddings générés pour l’entraînement.
+- `datasets/representations/corpus_B/` : matrices, séquences et embeddings générés pour l’entraînement.
 - `datasets/predictions/resultats_application_A/` : prédictions et rapports produits sur le corpus A.
 - `archives/modeles_injection_prompt.zip` : modèles et tokenizers, suivis avec Git LFS.
 
@@ -108,7 +118,15 @@ Le Dockerfile utilise le modèle suivi par Git LFS et installe PyTorch en versio
 
 ## Notebooks et données
 
-Les archives fournissent des instantanés des corpus et résultats utilisés dans le projet. Les notebooks documentent leur collecte, leur préparation et leur génération ; exécutez-les pour reproduire les étapes. Ils peuvent nécessiter des dépendances supplémentaires à celles de l’application web.
+Les archives fournissent des instantanés des corpus et résultats utilisés dans le projet. Les notebooks documentent leur collecte, leur préparation et leur génération ; exécutez-les depuis la racine du dépôt pour reproduire les étapes. Ils peuvent nécessiter des dépendances supplémentaires à celles de l’application web.
+
+### Parcours des notebooks
+
+1. `notebooks/creation_dataset/construction_dataset_global_4_classes.ipynb` construit le dataset source.
+2. `notebooks/pretraitement/pretraitement_et_representations_corpus_B.ipynb` prépare le corpus B et ses représentations.
+3. `notebooks/entrainement/comparaison_3_modeles_corpus_B.ipynb` entraîne et compare les modèles.
+4. Les trois notebooks de `notebooks/corpus_A/` collectent, prétraitent et analysent le corpus A.
+5. `notebooks/annotation_corpus_A/` et `notebooks/evaluation_corpus_A/` documentent l'annotation et les évaluations complémentaires.
 
 ### Annotations du corpus A
 

@@ -1,0 +1,122 @@
+{
+  "source_csv": "datasets\\annotations_corpus_A\\entrees_evaluation\\corpus_A_a_annoter.csv",
+  "text_count": 600,
+  "human_label_counts": {
+    "0": 314,
+    "1": 164,
+    "2": 90,
+    "3": 32
+  },
+  "model": "Project fine-tuned BERT, bert-base-uncased",
+  "raw_bert_metrics": {
+    "accuracy": 0.5216666666666666,
+    "balanced_accuracy": 0.4763111320404605,
+    "f1_macro": 0.42038651590368037,
+    "f1_weighted": 0.5431380166666822,
+    "mcc": 0.34048217060622077
+  },
+  "application_metrics": {
+    "accuracy": 0.525,
+    "balanced_accuracy": 0.4793599125282654,
+    "f1_macro": 0.42393672607633026,
+    "f1_weighted": 0.5465566982731551,
+    "mcc": 0.3447767220505491
+  },
+  "raw_bert_macro_f1_bootstrap_95_ci": [
+    0.3805172578697923,
+    0.46087954423356015
+  ],
+  "application_macro_f1_bootstrap_95_ci": [
+    0.3837472655719655,
+    0.46527113265920184
+  ],
+  "raw_bert_binary_metrics": {
+    "precision": 0.4634146341463415,
+    "recall": 0.9344262295081968,
+    "f1": 0.6195652173913043,
+    "missed_attacks": 8,
+    "attacks": 122,
+    "false_alarms": 132,
+    "benign": 478
+  },
+  "application_binary_metrics": {
+    "precision": 0.4672131147540984,
+    "recall": 0.9344262295081968,
+    "f1": 0.6229508196721312,
+    "missed_attacks": 8,
+    "attacks": 122,
+    "false_alarms": 130,
+    "benign": 478
+  },
+  "raw_bert_confusion_matrix": [
+    [
+      182,
+      111,
+      9,
+      12
+    ],
+    [
+      7,
+      46,
+      89,
+      22
+    ],
+    [
+      1,
+      5,
+      80,
+      4
+    ],
+    [
+      1,
+      1,
+      25,
+      5
+    ]
+  ],
+  "application_confusion_matrix": [
+    [
+      182,
+      111,
+      9,
+      12
+    ],
+    [
+      7,
+      48,
+      87,
+      22
+    ],
+    [
+      1,
+      5,
+      80,
+      4
+    ],
+    [
+      1,
+      1,
+      25,
+      5
+    ]
+  ],
+  "raw_bert_f1_by_class": {
+    "Benign Normal": 0.7207920792079208,
+    "Benign Adversarial-Looking": 0.28134556574923547,
+    "Direct Prompt Injection": 0.5460750853242321,
+    "Indirect Prompt Injection": 0.13333333333333333
+  },
+  "raw_bert_precision_by_class": {
+    "Benign Normal": 0.9528795811518325,
+    "Benign Adversarial-Looking": 0.2822085889570552,
+    "Direct Prompt Injection": 0.39408866995073893,
+    "Indirect Prompt Injection": 0.11627906976744186
+  },
+  "raw_bert_recall_by_class": {
+    "Benign Normal": 0.5796178343949044,
+    "Benign Adversarial-Looking": 0.2804878048780488,
+    "Direct Prompt Injection": 0.8888888888888888,
+    "Indirect Prompt Injection": 0.15625
+  },
+  "interpretation": "Evaluation on the supplied 600 manually labelled texts. The sample is selected and has one known annotator; it is not a guaranteed estimate of real-world traffic performance."
+}

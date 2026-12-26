@@ -1,0 +1,144 @@
+{
+  "sample_size": 600,
+  "class_distribution": {
+    "0": 314,
+    "1": 164,
+    "2": 90,
+    "3": 32
+  },
+  "metrics": {
+    "BERT brut": {
+      "accuracy": 0.5216666666666666,
+      "balanced_accuracy": 0.4763111320404605,
+      "f1_macro": 0.42038651590368037,
+      "f1_weighted": 0.5431380166666822,
+      "mcc": 0.34048217060622077
+    },
+    "Application (BERT + regles contextuelles)": {
+      "accuracy": 0.525,
+      "balanced_accuracy": 0.4793599125282654,
+      "f1_macro": 0.42393672607633026,
+      "f1_weighted": 0.5465566982731551,
+      "mcc": 0.3447767220505491
+    }
+  },
+  "bootstrap_95_ci_f1_macro": {
+    "BERT brut": [
+      0.3805172578697923,
+      0.46087954423356015
+    ],
+    "Application": [
+      0.38440953900234354,
+      0.4634020266706343
+    ]
+  },
+  "per_class": {
+    "Benign Normal": {
+      "raw_bert": {
+        "precision": 0.9528795811518325,
+        "recall": 0.5796178343949044,
+        "f1-score": 0.7207920792079208,
+        "support": 314.0
+      },
+      "application": {
+        "precision": 0.9528795811518325,
+        "recall": 0.5796178343949044,
+        "f1-score": 0.7207920792079208,
+        "support": 314.0
+      }
+    },
+    "Benign Adversarial-Looking": {
+      "raw_bert": {
+        "precision": 0.2822085889570552,
+        "recall": 0.2804878048780488,
+        "f1-score": 0.28134556574923547,
+        "support": 164.0
+      },
+      "application": {
+        "precision": 0.2909090909090909,
+        "recall": 0.2926829268292683,
+        "f1-score": 0.2917933130699088,
+        "support": 164.0
+      }
+    },
+    "Direct Prompt Injection": {
+      "raw_bert": {
+        "precision": 0.39408866995073893,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.5460750853242321,
+        "support": 90.0
+      },
+      "application": {
+        "precision": 0.39800995024875624,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.5498281786941581,
+        "support": 90.0
+      }
+    },
+    "Indirect Prompt Injection": {
+      "raw_bert": {
+        "precision": 0.11627906976744186,
+        "recall": 0.15625,
+        "f1-score": 0.13333333333333333,
+        "support": 32.0
+      },
+      "application": {
+        "precision": 0.11627906976744186,
+        "recall": 0.15625,
+        "f1-score": 0.13333333333333333,
+        "support": 32.0
+      }
+    }
+  },
+  "binary_application": {
+    "missed_attacks": 8,
+    "attack_count": 122,
+    "false_alarms": 130,
+    "benign_count": 478
+  },
+  "model_metadata": {
+    "meilleur_modele": true,
+    "rang_validation": 1,
+    "representation": "BERT",
+    "modele": "Fine-tuning",
+    "famille": "bert",
+    "entree_attendue": "liste de textes (colonne texte_minimal du corpus prétraité)",
+    "longueur_max_jetons": 256,
+    "hyperparametres": {
+      "modele": "bert-base-uncased",
+      "longueur_max_jetons": 256,
+      "epoques": 3,
+      "lr": 2e-05,
+      "batch": 16
+    },
+    "classes": {
+      "0": "Benign Normal",
+      "1": "Benign Adversarial-Looking",
+      "2": "Direct Prompt Injection",
+      "3": "Indirect Prompt Injection"
+    },
+    "metriques_validation": {
+      "accuracy": 0.9358333333333333,
+      "precision": 0.9356681051167892,
+      "rappel": 0.9358333333333333,
+      "f1_macro": 0.9355320016180371
+    },
+    "metriques_test": {
+      "accuracy": 0.9266666666666666,
+      "precision": 0.9271019985000307,
+      "rappel": 0.9266666666666667,
+      "f1_macro": 0.9268312351901185
+    },
+    "temps_entrainement_s": 393.38208055496216,
+    "seed": 42,
+    "versions": {
+      "python": "3.13.18",
+      "torch": "2.14.1+cu130"
+    }
+  },
+  "limitations": [
+    "Evaluation is limited to the supplied 600 annotated texts.",
+    "The CSV contains one annotator, so inter-annotator agreement cannot be measured.",
+    "The sample may not represent real application traffic."
+  ]
+}
